@@ -40,6 +40,4 @@ I am a passionate Full-Stack Developer skilled in **Next.js, React.js, Node.js, 
 
 ---
 
-## 📊 GitHub Stats:
-
 ![Huzaif's GitHub stats](https://github-readme-stats.vercel.app/api?username=huzaif2006&show_icons=true&theme=tokyonight)
